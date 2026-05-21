@@ -35,14 +35,13 @@ export class ProductoPage implements OnInit {
 
   guardar() {
     if (this.formProducto.valid) {
-      console.log('✅ Producto registrado:');
+      console.log('Producto registrado:');
       console.log(this.formProducto.value);
     } else {
-      console.log('❌ Formulario inválido');
+      console.log('Formulario invalido');
     }
   }
 
-  // Getters para acceder fácil a los campos en el HTML
   get nombre() {
     return this.formProducto.get('nombre');
   }

@@ -7,7 +7,6 @@ import { IonicModule } from '@ionic/angular';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 
-//crear una interface para definir propiedades que el componente lista va a tener
 interface Componente {
   icon: string;
   name: string;
@@ -23,9 +22,6 @@ interface Componente {
   imports: [CommonModule, IonicModule, FormsModule, RouterLink],
 })
 export class InicioPage implements OnInit {
-  //crear nuevo listado
-
-  //componentes: any^[] = [];
   componentes: Componente[] = [
     {
       icon: 'american-football-outline',

@@ -9,7 +9,6 @@
 
 <ion-content [fullscreen]="true" class="ion-padding">
   <form [formGroup]="formProducto" (ngSubmit)="guardar()">
-    <!-- NOMBRE DEL PRODUCTO -->
     <ion-item>
       <ion-label position="stacked">Nombre del producto *</ion-label>
       <ion-input
@@ -25,7 +24,6 @@
       >
     </div>
 
-    <!-- PRECIO -->
     <ion-item>
       <ion-label position="stacked">Precio *</ion-label>
       <ion-input formControlName="precio" type="number" placeholder="Ej: 15.50">
@@ -40,7 +38,6 @@
       >
     </div>
 
-    <!-- STOCK -->
     <ion-item>
       <ion-label position="stacked">Stock *</ion-label>
       <ion-input formControlName="stock" type="number" placeholder="Ej: 50">
@@ -49,13 +46,12 @@
     <div class="error" *ngIf="stock?.touched && stock?.invalid">
       <small *ngIf="stock?.errors?.['required']">El stock es obligatorio</small>
       <small *ngIf="stock?.errors?.['pattern']"
-        >Solo se permiten números enteros</small
+        >Solo se permiten numeros enteros</small
       >
     </div>
 
-    <!-- CÓDIGO -->
     <ion-item>
-      <ion-label position="stacked">Código del producto *</ion-label>
+      <ion-label position="stacked">Codigo del producto *</ion-label>
       <ion-input
         formControlName="codigo"
         type="text"
@@ -66,14 +62,13 @@
     </ion-item>
     <div class="error" *ngIf="codigo?.touched && codigo?.invalid">
       <small *ngIf="codigo?.errors?.['required']"
-        >El código es obligatorio</small
+        >El codigo es obligatorio</small
       >
       <small *ngIf="codigo?.errors?.['pattern']"
-        >Debe tener exactamente 8 caracteres alfanuméricos</small
+        >Debe tener exactamente 8 caracteres alfanumericos</small
       >
     </div>
 
-    <!-- BOTÓN GUARDAR -->
     <ion-button
       expand="block"
       type="submit"

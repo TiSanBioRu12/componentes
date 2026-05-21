@@ -4,35 +4,42 @@ import { PreloadAllModules, RouterModule, Routes } from '@angular/router';
 const routes: Routes = [
   {
     path: 'inicio',
-    loadComponent: () => import('./pages/inicio/inicio.page').then(m => m.InicioPage)
+    loadComponent: () =>
+      import('./pages/inicio/inicio.page').then((m) => m.InicioPage),
   },
   {
     path: 'alert',
-    loadComponent: () => import('./pages/alert/alert.page').then(m => m.AlertPage)
+    loadComponent: () =>
+      import('./pages/alert/alert.page').then((m) => m.AlertPage),
   },
   {
     path: 'action-sheet',
-    loadComponent: () => import('./pages/action-sheet/action-sheet.page').then(m => m.ActionSheetPage)
+    loadComponent: () =>
+      import('./pages/action-sheet/action-sheet.page').then(
+        (m) => m.ActionSheetPage,
+      ),
   },
   {
     path: 'input',
-    loadComponent: () => import('./pages/input/input.page').then(m => m.InputPage)
+    loadComponent: () =>
+      import('./pages/input/input.page').then((m) => m.InputPage),
   },
   {
     path: 'producto',
-    loadComponent: () => import('./pages/producto/producto.page').then(m => m.ProductoPage)
+    loadComponent: () =>
+      import('./pages/producto/producto.page').then((m) => m.ProductoPage),
   },
   {
     path: '',
     redirectTo: 'inicio',
-    pathMatch: 'full'
+    pathMatch: 'full',
   },
 ];
 
 @NgModule({
   imports: [
-    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })
+    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules }),
   ],
-  exports: [RouterModule]
+  exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}
