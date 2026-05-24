@@ -30,6 +30,16 @@ const routes: Routes = [
       import('./pages/producto/producto.page').then((m) => m.ProductoPage),
   },
   {
+    path: 'avatar',
+    loadComponent: () =>
+      import('./pages/avatar/avatar.page').then((m) => m.AvatarPage),
+  },
+  {
+    path: 'button',
+    loadComponent: () =>
+      import('./pages/button/button.page').then((m) => m.ButtonPage),
+  },
+  {
     path: '',
     redirectTo: 'inicio',
     pathMatch: 'full',

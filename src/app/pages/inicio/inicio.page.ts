@@ -40,6 +40,18 @@ export class InicioPage implements OnInit {
       name: 'Producto',
       redirectTo: '/producto',
     },
+
+    {
+      icon: 'person-outline',
+      name: 'Avatar',
+      redirectTo: '/avatar',
+    },
+
+    {
+      icon: 'radio-button-on-outline',
+      name: 'Button',
+      redirectTo: '/button',
+    },
   ];
 
   constructor() {}
